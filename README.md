@@ -28,7 +28,7 @@ Best AI Girlfriend Products and Platforms. This list focuses on products explici
 | **Local Waifu** | Runs entirely on your own computer: bundled local LLM, on-device image generation for selfies, voice, and image understanding. Persistent long-term memory, seven-stage relationship progression, 8-axis personality builder, multiple characters. | Free trial / Paid | [Local Waifu](https://localwaifu.com) | macOS + Windows desktop app. No account and no telemetry; keeps working with outbound connections blocked. One-time purchase, 7-day free trial. |
 | **T-Social** | Telegram Mini App with creator Reels, a Trending page, AI chat characters (AI girls) and tap-to-chat with creators' AI chat clones. 18+ | Free | [T-Social](https://tsocial.me/) | Runs inside Telegram, no separate app install. Open it at https://t.me/TSocialAppBot. |
 | **Sammi: AI Girlfriend** | Fictional AI character text chat, voice interaction, customization and creative roleplay. | Free download / In-app purchases | [Sammi](https://sammiai.app/) | Android app published by Joy Fun; available on Google Play. |
-| **Starwig** | Telegram bot with 10 bilingual characters, persistent memory, voice replies, on-demand photos and short videos; wholesome, no adult content. | Free (20 msgs/day) / Stars subscription | [@linwan_velvet_bot](https://t.me/linwan_velvet_bot) | Runs entirely in Telegram; zh/en; 100⭐/7 days or 500⭐/30 days. |
+| **Starwig** | Telegram bot with 10 bilingual characters, persistent memory, voice replies, on-demand photos and short videos; flirty but no explicit content. | Free (20 msgs/day) / Stars subscription | [@linwan_velvet_bot](https://t.me/linwan_velvet_bot) | Runs entirely in Telegram; zh/en; 100⭐/7 days or 500⭐/30 days. |
 
 
 ---
