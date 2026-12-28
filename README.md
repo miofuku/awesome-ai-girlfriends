@@ -66,6 +66,7 @@ Independent review and comparison sites that test AI companion platforms and ran
 |-------|------------|---------|
 | **Top AI Chat Girls** | Independent reviews and side-by-side rankings of AI girlfriend and companion apps, comparing features, memory, pricing, and NSFW policies. | [Top AI Chat Girls](https://topaichatgirls.org) |
 | **Spicy Lab** | Independent NSFW (18+) AI image, video, and chat model rankings with fixed intensity levels, side-by-side test runs, blind quality scoring, and a published methodology; not a generator (data updated 2026-11-07: 160 models, 3,854 runs). | [Spicy Lab](https://spicyapi.app) |
+| **AI Partner Club** | French-language reviews of 21 AI girlfriend apps: free messages counted before the paywall, real subscription prices, billing descriptor and age check for each app. | [AI Partner Club](https://aipartnerclub.com) |
 
 ---
 
