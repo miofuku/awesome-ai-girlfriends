@@ -55,6 +55,7 @@ Tools for designing and customizing the appearance and (sometimes) personality o
 | **Mistress.to** | Femdom AI companion featuring interactive voice calls, text, image, and video generation | Paid (Tokens) | [Mistress.to](https://mistress.to) |
 | **Nastia AI** | NSFW focused, chatbot, image generation | Paid | [Nastia AI](https://nastia.ai/) |
 | **Trystique** | Interactive stories where you play your own role with one or several fictional AI characters; character image generation; 18+, optional NSFW roleplay | Free preview / Paid | [Trystique](https://trystique.ai/) |
+| **Ishita Verma Bot** | Hindi AI companion on Telegram (18+, AI character): dost jaisi baat-cheet, Hindi me chat, yaad rakhti hai. Disclosure: this is our own bot. | Free | Ishita Verma Bot | 18+ only; clean, friendly Hindi chat with memory. |
 
 
 ---
